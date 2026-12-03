@@ -35,6 +35,7 @@ This page is the open-source resource index. Complete competition solutions, cor
 
 ## 📚 Learning Knowledge Bases
 
+- BotsTest maintainers: search quadruped and humanoid model profiles, linked specification sources and embodied AI learning resources [BotsTest](https://botstest.com/)
 - Fujian University of Technology 2025 full-stack quadruped knowledge base: [Main Knowledge Base](https://wcn9j5638vrr.feishu.cn/wiki/space/7570988375279517715?ccm_open_type=lark_wiki_spaceLink&open_tab_from=wiki_home)
 - Damiao Technology fundamentals of legged robot control: [Legged Robot Control](https://my.feishu.cn/wiki/D88NwctmXieODakf3f1cPWCinfe)
 - Damiao Technology deep-RL notes for legged robots: [In-depth Reinforcement Learning Notes](https://my.feishu.cn/wiki/Sn4iwqtREio1llkzJ6Vc9wIwnmf)

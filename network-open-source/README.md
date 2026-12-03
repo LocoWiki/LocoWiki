@@ -36,6 +36,7 @@
 
 ## 📚 学习知识库
 
+- BotsTest 维护团队：查找四足和人形机器人机型、规格出处及具身智能学习资料 [BotsTest](https://botstest.com/)
 - 福建理工大学 2025 四足机器人全栈知识库：[总知识库](https://wcn9j5638vrr.feishu.cn/wiki/space/7570988375279517715?ccm_open_type=lark_wiki_spaceLink&open_tab_from=wiki_home)
 - 达妙科技足式机器人控制基础：[足式机器人控制](https://my.feishu.cn/wiki/D88NwctmXieODakf3f1cPWCinfe)
 - 达妙科技足式强化学习笔记：[足式深度强化学习笔记](https://my.feishu.cn/wiki/Sn4iwqtREio1llkzJ6Vc9wIwnmf)
